@@ -1,6 +1,10 @@
 import { observable } from "mobx";
 import { NodeStore } from "./NodeStore";
 
+/**
+ * StaticTextNodeStores displays editable text.
+ * Extends NodeStore.
+ */
 export class StaticTextNodeStore extends NodeStore {
 
     constructor(initializer: Partial<StaticTextNodeStore>) {
@@ -25,5 +29,5 @@ export class StaticTextNodeStore extends NodeStore {
     public title: string = "";
 
     @observable
-    public text: string = "";
+    public text: string = ""; //displayed text
 }

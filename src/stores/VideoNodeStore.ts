@@ -1,6 +1,10 @@
 import { observable } from "mobx";
 import { NodeStore } from "./NodeStore";
 
+/**
+ * VideoNodeStores display a video.
+ * Extends NodeStore.
+ */
 export class VideoNodeStore extends NodeStore {
 
     constructor(initializer: Partial<VideoNodeStore>) {
@@ -9,9 +13,8 @@ export class VideoNodeStore extends NodeStore {
     }
 
     @observable
-    public title: string | undefined;
+    public title: string = "";
 
     @observable
-    public url: string | undefined;
-
+    public url: string | undefined; //url of the displayed video
 }

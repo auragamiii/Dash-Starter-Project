@@ -1,0 +1,12 @@
+/* Small grey square in bottom right corner of nodes allow for click and drag resizing */
+.resize {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 10px;
+    height: 10px;
+    cursor: nwse-resize;
+    opacity: 0.5;
+    background-color: gray;
+    border-radius: 2px;
+}

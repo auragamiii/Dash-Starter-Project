@@ -1,0 +1,26 @@
+NOTES ON FUNCTIONALITY:
+    - ADDING NODES: There is a an AddNodeButton in the bottom left corner. Clicking will open a menu of different node types.
+        To add nodes within a collection, ensure the collection is active (NodeMenu open) and use the same AddNodeButton.
+    - RESIZE: A small grey square in the bottom right corner in every node - click, drag, click.
+    - EDITING NODE TITLES: Double click the title, type, and hit the enter key.
+    - UPLOADING MEDIA: The "^" button in the NodeMenu of Image and Video nodes will allow a file upload. The same button will
+        allow a pasted url to be displayed on a Website node.
+    - COLLECTIONS GRID: The "#" button in the NodeMenu will organize all nodes into a grid, displaying the node type and title.
+        Click the button again to go back to freeform.
+    - LINKING: The rightmost button in the NodeMenu displays a number that corresponds to the number of links. Clicking it will
+        display a list of titles of the linked nodes. Clicking on a title will bring you to the location of the linked node.
+        TO REMOVE LINKS: click the red X next to the title of the node you want to unlink.
+        TO ADD LINKS: click the "+Link" button at the bottom of the list. Click the node you want to link.
+
+NOTES ON THE PROJECT/DESIGN CHOICES:
+    This was my first time coding using SCSS, TypeScript, and React, so this program is far from perfect.
+
+    A note on collections: to make it "active", you must click on the borders of the collection. I had trouble with handling
+    the mouse/pointer functionality, so clicks within the collection space allow for panning, the top bar for movement on the
+    canvas, and the border for activating the NodeMenu.
+
+    Why I chose a grid for collections: I got lost myself trying to navigate a freeform canvas. This simple grid allows you
+    to make sure you have all the information for whatever you're working on, to avoid getting disoriented within the collection.
+
+    Limitations of the website node: My implementation of iframe is limited, and several websites are unable to be embedded.
+    Basic websites like wikipedia work, but if you wanted to embed Canvas or other websites it is likely it wouldn't be possible.

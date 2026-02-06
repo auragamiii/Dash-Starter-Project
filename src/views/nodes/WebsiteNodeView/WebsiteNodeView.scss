@@ -1,0 +1,16 @@
+.node {
+    &.websiteNode {
+        background: lightcoral;    
+    
+    .website-iframe {
+        width: 100%;
+        height: calc(100% - 60px); //Margin under the iframe
+        border: none;
+    }
+    
+    .content { //Specifically allows iframe to expand vertically with resizing
+        height: 100%;
+        padding: 20px;
+    }
+    }
+}

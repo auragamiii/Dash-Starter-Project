@@ -1,0 +1,68 @@
+.node {
+    &.collectionNode {
+        background: lightgrey;
+        border: 8px solid #888;
+
+        .title {
+            position: relative;
+            z-index: 10; //Title floats above all nodes inside
+            padding-left: 10px;
+        }
+
+        /* Container that holds the collection content */
+        .collection-container {
+            width: 100%;
+            height: calc(100% - 20px); //Account for topbar
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Content area where nodes are rendered - pannable */
+        .collection-content {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        /* Grid view - nodes as cards with node type and title */
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, 120px);
+            gap: 15px;
+            padding: 15px;
+            width: 100%;
+            overflow-y: auto;
+            justify-content: start;
+        }
+
+        /* Individual cards for nodes in grid view */
+        .grid-card {
+            width: 120px;
+            height: 120px;
+            background: white;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Node type label for grid cards */
+        .grid-card-type {
+            font-size: 12px;
+            color: #666;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        /* Node titles for grid cards */
+        .grid-card-title {
+            font-size: 14px;
+            color: #333;
+            text-align: center;
+            word-break: break-word;
+        }
+    }
+}

@@ -1,10 +1,9 @@
+/* Base styles for all nodes */
 .node {
     position: absolute;
     background: #cdcdcd;
     width: 300px;
     height: 300px;
-    overflow: hidden;
-
         
     &.minimized {
         width: 30px;
